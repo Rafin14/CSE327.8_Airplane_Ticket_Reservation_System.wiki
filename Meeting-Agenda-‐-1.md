@@ -3,7 +3,8 @@ Date/Location: 18-August-2023 at 10:30pm in Google Meet
 Information Updates/Reminders
 
 =============================
-*The next 6-8 weeks, we are going to work on a project.
+
+The next 6-8 weeks, we are going to work on a project.
 
 
 *Everyone should be able to use git, github wiki’s, Trello, Slack.
