@@ -1,0 +1,94 @@
+<h1>Coding standards(PHP):</h1>
+
+<h3>Opening and Closing PHP Tags  <br/></h3>
+When embedding multi-line PHP snippets within an HTML block, the PHP open and close tags must be on a line by themselves.<br/><br/>
+Correct (Multiline):
+
+ function foo() {
+    ?>
+    <div>
+        <?php
+        echo esc_html(
+            bar(
+                $baz,
+                $bat
+            )
+        );
+        ?>
+    </div>
+    <?php}
+
+Correct (Single Line):
+ <input name="<?php echo esc_attr( $name ); ?>" />
+
+<h3>Naming Conventions <br/></h3>
+
+Use lowercase letters in variable, action/filter, and function names Separate words via underscores. 
+
+ function some_name( $some_variable ) {}
+
+Class, trait, interface and enum names should use capitalized words separated by underscores. Any acronyms should be all upper case.
+ class Walker_Category extends Walker {}class WP_HTTP {}
+ interface Mailer_Interface {}trait Forbid_Dynamic_Properties {}enum Post_Status {}
+
+Constants should be in all upper-case with underscores separating words:
+ define( 'DOING_AJAX', true );
+
+Files should be named descriptively using lowercase letters. Hyphens should separate words.
+ my-plugin-name.php
+
+Class file names should be based on the class name with class- prepended and the underscores in the class name replaced with hyphens, for example, WP_Error becomes:
+ class-wp-error.php
+
+<h3>IfElse and Switch-Case: <br/></h3>
+
+ if ((condition1) || (condition2)) {
+   action1;
+ }elseif ((condition3) && (condition4)) {
+   action2;
+ }else {
+   default action;
+ }
+
+You can write the switch statements as follows
+
+ switch (condition) {
+   case 1:
+     action1;
+     break;
+   case 2:
+     action2;
+     break;
+   default:
+     defaultaction;
+     break;
+ }
+
+<h3>Function Calls <br/></h3>
+
+Function Calls − Functions should be called with no spaces between the function name, the opening parenthesis, and the first parameter; spaces between commas and each parameter, and no space between the last parameter, the closing parenthesis, and the semicolon. 
+
+Here's an example −
+
+ $var = foo($bar, $baz, $quux);
+
+Function Definitions − Function declarations follow the "BSD/Allman style" −
+
+ function fooFunction($arg1, $arg2 = '') {
+   if (condition) {
+      statement;
+   }
+   return $val;
+ }
+
+<h3>Formatting SQL statement for Database queries <br/></h3>
+
+ $var = "dangerous'"; // Raw data that may or may not need to be escaped.$id = some_foo_number(); // Data we expect to be an integer, but we're not 
+ certain.
+ $wpdb->query( $wpdb->prepare( "UPDATE $wpdb->posts SET post_title = %s WHERE ID = %d", $var, $id ) );
+
+The following placeholders can be used in the query string:
+ - (integer)
+ - (float)
+ - (string)
+ -%(identifier, e.g. table/field names)
