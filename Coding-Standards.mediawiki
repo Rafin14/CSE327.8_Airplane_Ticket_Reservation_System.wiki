@@ -172,3 +172,4 @@ A consequence of using "untidy" HTML styles, might result in JavaScript errors.
 These two JavaScript statements will produce different results:
  const obj = getElementById("Demo")
  const obj = getElementById("demo")
+
