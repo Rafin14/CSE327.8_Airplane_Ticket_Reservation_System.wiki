@@ -92,3 +92,31 @@ The following placeholders can be used in the query string:
  - (float)
  - (string)
  -%(identifier, e.g. table/field names)
+
+<h1>Coding standards(JavaScript):</h1>
+
+<h3>Variable Names <br/></h3>
+All names start with a letter.
+Example;
+
+ firstName = "John";
+ lastName = "Doe";
+ price = 19.90;
+ tax = 0.20;
+ fullPrice = price + (price * tax);
+
+
+<h3>Statement Rules</h3></br>
+General rules for simple statements:
+
+Always end a simple statement with a semicolon.
+Examples:
+ const cars = ["Volvo", "Saab", "Fiat"];
+
+ const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 50,
+  eyeColor: "blue"
+ };
+
