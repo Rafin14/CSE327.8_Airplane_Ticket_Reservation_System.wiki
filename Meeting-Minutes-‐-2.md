@@ -4,7 +4,7 @@
 Attendees: 1) Rafin Hassan,2) Zarin Tasnim Roshni,
 3) Ahanaf Tahomid,4) Ismail Mobin Choudhury & 5) Minhaj Siam 
 
-Start Time: 08:00 pm 
+Start Time: 08:00 pm <br/>
 End Time: 09:30 pm
 
 Decisions
