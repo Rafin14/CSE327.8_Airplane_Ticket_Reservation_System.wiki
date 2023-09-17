@@ -1,5 +1,3 @@
-# Meeting Agenda - 2
-
 ### Date/Location: 17-September-2023 at 8:00pm in Google Meet
 
 Information Updates/Reminders
