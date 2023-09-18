@@ -12,7 +12,7 @@ Decisions
 * Each member will do Two Expanded Use-Cases with specifications.
 * Each team member will do One Sequence Diagram of their assigned features.
 * The Class Diagram and the Use-Case Diagram will be done by all of the members together.
-* LucidChart will be used for the drawing the diagrams.
+* LucidChart and PlantUML will be used for the drawing the diagrams.
 
 Actions
 =======
