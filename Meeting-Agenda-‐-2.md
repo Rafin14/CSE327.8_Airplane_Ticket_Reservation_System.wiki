@@ -5,7 +5,7 @@ Information Updates/Reminders
 * We are going to work on the Software Design Specification(SDS) for our project which includes the Use-Case Diagram, Sequence Diagram, Class Diagram and Expanded Use-Cases, the deadline is September 20th.
 
 
-* Everyone should be able to use LucidChart and/or Draw.io.
+* Everyone should be able to use LucidChart and/or Draw.io and/or PlantUML.
 
 Decisions Needed
 ================
