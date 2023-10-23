@@ -1,0 +1,37 @@
+<h1>PHPUnit</h1>
+PHP is a general-purpose programming language. While it originally only supported the paradigm of procedural programming, most PHP code that is written today leverages the language’s capabilities for object-oriented programming. As it is especially suited for web development, you probably made your first contact with PHP in an environment where PHP code is executed on a web server.
+
+PHPUnit provides a framework for writing tests as well as a command-line tool for running these tests
+
+<h2>Writing Tests for PHPUnit</h2>
+
+<h3>Asserting Return Values</h3>
+
+This first example introduces the basic conventions and steps for writing tests
+with PHPUnit:
+
+* The tests for a class ``Greeter`` go into a class ``GreeterTest``.
+* GreeterTest`` inherits from ``PHPUnit\Framework\TestCase``.
+* The tests are public methods that are named ``test*``.
+ Alternatively, you can use the ``PHPUnit\Framework\Attributes\Test`` attribute on a method to mark it as a 
+ test method. See the section on the :ref:`Test <appendixes.attributes.test>` attribute for details.
+* Inside the test methods, assertion methods such as ``assertSame()`` (see :ref:`appendixes.assertions`) are used to assert that an actual value matches an expected value, for instance.
+
+Example 2.1 A class named Greeter (declared in src/Greeter.php)
+ <?php declare(strict_types=1); 
+ final class Greeter
+ {
+     public function greet(string $name): string
+     {
+         return 'Hello, ' . $name . '!';
+     }
+ }
+
+Running the test shown above yields the output shown below:
+
+  ./tools/phpunit tests/GreeterTest.php
+  PHPUnit 10.4.0 by Sebastian Bergmann and contributors.
+  Runtime:       PHP 8.2.11
+  .                              1 / 1 (100%)
+  Time: 00:00.001, Memory: 22.52 MB
+  OK (1 test, 1 assertion)
