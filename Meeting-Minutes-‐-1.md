@@ -11,7 +11,6 @@ Decisions
 =========
 * Select Programming Language - FrontEnd: HTML, CSS, JAVASCRIPT
                               - Backend:  PHP, SQL                        
-* Frameworks : Bootstrap, React
 
 Actions
 =======
